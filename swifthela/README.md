@@ -8,7 +8,7 @@ A Kenyan youth microfinance web platform built with React, Node.js, Express, and
 - **Backend:** Node.js, Express, MySQL2, express-validator, Helmet
 - **Payment:** Simulated M-Pesa STK Push
 
-## Prerequisites
+## Prerequisites of the larestr
 
 - Node.js 18+
 - MySQL 8+
